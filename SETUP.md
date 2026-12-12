@@ -1,5 +1,7 @@
 # Set up Playnite Library with the Playnite Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/playnite-library-setup](https://qaemdev.com/guides/playnite-library-setup)**.
+
 Playnite Library puts your Playnite library on the XENEON EDGE: every game with its cover, how long you've played it and when you last did, from Steam, Epic, GOG, emulators and everything else you keep in Playnite. Tap a game to play it through Playnite. The widget reads your library through the Playnite Helper, a free app for your PC, and nothing leaves your PC.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.
