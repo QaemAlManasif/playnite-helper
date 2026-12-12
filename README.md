@@ -26,4 +26,4 @@ Settings > Apps > Installed apps > **Playnite Helper** > Uninstall. Its data and
 
 ## Support
 
-https://qaemdev.com/guides/playnite-library-setup
+[Setup guide](SETUP.md)
